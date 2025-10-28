@@ -1,0 +1,2 @@
+# PalkyBot
+Bot Multiplataformas
