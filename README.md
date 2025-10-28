@@ -1,2 +1,1 @@
-# PalkyBot
-Bot Multiplataformas
+# Project_Template
